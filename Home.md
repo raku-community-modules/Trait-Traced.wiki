@@ -1,0 +1,1 @@
+Welcome to the wiki for `Trait::Traced`. Refer to the links in the sidebar for documentation on its various features.
